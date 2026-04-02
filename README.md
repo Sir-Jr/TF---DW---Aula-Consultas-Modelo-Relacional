@@ -129,13 +129,3 @@ Este laboratório permite praticar:
 
 ---
 
-## 👨‍💻 Autor
-
-Desenvolvido como atividade prática da disciplina de Desenvolvimento Web.
-
----
-
-## ✅ Status
-
-✔️ Concluído
-✔️ Pronto para entrega
